@@ -1,0 +1,1 @@
+# intel-hd-2500-windows-graphics-driver
